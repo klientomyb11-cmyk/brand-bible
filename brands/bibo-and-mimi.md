@@ -7,6 +7,8 @@ Long-term goal: a brand big enough for its own merch.
 - The Bibo and Mimi design never changes. Videos, formats and hooks can change; the characters cannot.
 - Reference art lives in `characters/bibo-and-mimi/`. If an image there disagrees with any description, the image wins.
 - A redrawn design was rejected (Nov 29, 2026). Use the original.
+- Render characters only with `toolkit/render.py` (original template). Ready-made images: `characters/bibo-and-mimi/`.
+- Body color changes with the mood (happy = Bibo teal #4FB39A, Mimi pink #FF9CC8; other moods mix 88% toward the mood color). Use it in stories to teach feelings.
 
 ## Voices (Speko)
 - Bibo = **Puck**
