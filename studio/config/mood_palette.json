@@ -1,0 +1,42 @@
+{
+  "source": "BRAND_RULES (Nov 27, 2026) via toolkit/render.py",
+  "mix_toward_mood": 0.88,
+  "base": {
+    "bibo": "#4FB39A",
+    "mimi": "#FF9CC8"
+  },
+  "approved": {
+    "happy": null,
+    "excited": "#FFA94D",
+    "proud": "#FFD84D",
+    "surprised": "#6FD0F5",
+    "confused": "#C7B49A",
+    "shy": "#FF8FBF",
+    "sad": "#6C9EE8",
+    "mad": "#F0605A",
+    "scared": "#A889E8",
+    "calm": "#7FD6B0",
+    "sleepy": "#B4ADD6",
+    "silly": "#BDE35F"
+  },
+  "proposed_pending_approval": {
+    "curious": "#FFC2A1",
+    "nervous": "#B8C4C9"
+  },
+  "aliases": {
+    "happiness": "happy",
+    "excitement": "excited",
+    "sadness": "sad",
+    "anger": "mad",
+    "angry": "mad",
+    "fear": "scared",
+    "surprise": "surprised",
+    "embarrassment": "shy",
+    "embarrassed": "shy",
+    "calmness": "calm",
+    "laughing": "happy",
+    "crying": "sad",
+    "curiosity": "curious",
+    "nervousness": "nervous"
+  }
+}
