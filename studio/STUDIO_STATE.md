@@ -84,3 +84,9 @@ Read this first in every studio session. Update it after every milestone.
 - `proto_v3.py` Bibo test: 0.04 s/frame. The limits come from the drawings available: no blink, no lip-sync, no independent arm motion, no sad Bibo drawing. The sheet sprites are only ~150 px, so they look soft when enlarged.
 - Mimi as-is mood recolour works (`sheet_asis/mimi_mood_test.png`). Body, ears and fins change colour; cheeks, crown, eyes and outline are protected. Mimi base measured #FDC1C9.
 - Higgsfield has 0 credits (free plan), so extra drawings must come from the owner's own image tool (prompt pack sent Dec 10).
+
+## Dec 10, 2026: owner said "ignore everything, back to the old form"
+- The ORIGINAL Bibo & Mimi design (gumdrop monsters, the template SVG rig in `2d/puppet.py` + `2d/proto_bibo.py`) is the active design again.
+- The new character sheet (Dec 8 and Dec 10 versions), the traced rig `bibo_v2` and the as-is sprite work (`2d/sheet_asis/`) are paused and kept for reference only. Nothing was deleted.
+- The extra-drawings / Higgsfield / Canva plan is dropped.
+- Mood colours: approved palette on the original base (bibo #4FB39A, mimi #FF9CC8); curious and nervous still not approved.
