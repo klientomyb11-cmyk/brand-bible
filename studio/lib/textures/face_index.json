@@ -1,0 +1,186 @@
+{
+ "bibo": {
+  "cols": 4,
+  "rows": 4,
+  "faces": {
+   "happy": {
+    "cell": 0,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "excited": {
+    "cell": 1,
+    "eye3d_L": false,
+    "eye3d_R": false
+   },
+   "proud": {
+    "cell": 2,
+    "eye3d_L": false,
+    "eye3d_R": false
+   },
+   "surprised": {
+    "cell": 3,
+    "eye3d_L": false,
+    "eye3d_R": false
+   },
+   "confused": {
+    "cell": 4,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "shy": {
+    "cell": 5,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "sad": {
+    "cell": 6,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "mad": {
+    "cell": 7,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "scared": {
+    "cell": 8,
+    "eye3d_L": false,
+    "eye3d_R": false
+   },
+   "calm": {
+    "cell": 9,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "sleepy": {
+    "cell": 10,
+    "eye3d_L": false,
+    "eye3d_R": false
+   },
+   "silly": {
+    "cell": 11,
+    "eye3d_L": true,
+    "eye3d_R": false
+   },
+   "blink": {
+    "cell": 12,
+    "eye3d_L": false,
+    "eye3d_R": false
+   }
+  },
+  "mouths": {
+   "happy": 0,
+   "excited": 1,
+   "proud": 2,
+   "surprised": 3,
+   "confused": 4,
+   "shy": 5,
+   "sad": 6,
+   "mad": 7,
+   "scared": 8,
+   "calm": 9,
+   "sleepy": 10,
+   "silly": 11,
+   "talk_rest": 12,
+   "talk_mid": 13,
+   "talk_open": 14,
+   "talk_o": 15
+  }
+ },
+ "mimi": {
+  "cols": 4,
+  "rows": 4,
+  "faces": {
+   "happy": {
+    "cell": 0,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "excited": {
+    "cell": 1,
+    "eye3d_L": false,
+    "eye3d_R": false
+   },
+   "proud": {
+    "cell": 2,
+    "eye3d_L": false,
+    "eye3d_R": false
+   },
+   "surprised": {
+    "cell": 3,
+    "eye3d_L": false,
+    "eye3d_R": false
+   },
+   "confused": {
+    "cell": 4,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "shy": {
+    "cell": 5,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "sad": {
+    "cell": 6,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "mad": {
+    "cell": 7,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "scared": {
+    "cell": 8,
+    "eye3d_L": false,
+    "eye3d_R": false
+   },
+   "calm": {
+    "cell": 9,
+    "eye3d_L": true,
+    "eye3d_R": true
+   },
+   "sleepy": {
+    "cell": 10,
+    "eye3d_L": false,
+    "eye3d_R": false
+   },
+   "silly": {
+    "cell": 11,
+    "eye3d_L": true,
+    "eye3d_R": false
+   },
+   "blink": {
+    "cell": 12,
+    "eye3d_L": false,
+    "eye3d_R": false
+   }
+  },
+  "mouths": {
+   "happy": 0,
+   "excited": 1,
+   "proud": 2,
+   "surprised": 3,
+   "confused": 4,
+   "shy": 5,
+   "sad": 6,
+   "mad": 7,
+   "scared": 8,
+   "calm": 9,
+   "sleepy": 10,
+   "silly": 11,
+   "talk_rest": 12,
+   "talk_mid": 13,
+   "talk_open": 14,
+   "talk_o": 15
+  }
+ },
+ "region_svg": [
+  100,
+  150,
+  300,
+  300
+ ]
+}

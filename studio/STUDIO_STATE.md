@@ -61,3 +61,9 @@ Read this first in every studio session. Update it after every milestone.
 6. Render cache: each shot is hashed (shot JSON + asset versions). An unchanged shot is never re-rendered. Intro, outro and title cards are rendered once and reused.
 7. Preview: 50% size, 12 fps, low samples. Final: full HD, 24 fps.
 8. One pasted command starts the whole overnight render queue. Claude checks contact sheets; the owner reviews the cut.
+
+## 2D vs 3D test (Dec 10, 2026)
+- 2D puppet rig, original design (`studio/2d/puppet.py`, `proto_bibo.py`): exact template paths plus plush shading (soft gradient, fabric grain, inner rim, contact shadow). Controls: squash, tilt, fins, feet, tuft, blink, eye look, 12 mood faces, 4 talk visemes, HSV mood colour. **0.093 s/frame on the cloud 2-CPU box** (12 s clip = 27 s), no PC needed.
+- Cut-out sprites from the Dec 8 sheet (`proto_sheet.py`): 0.035 s/frame, mood recolour works, but only 7 drawings, so no wave, no blink, no lip-sync, no sad face, and soft upscaled pixels (the sheet sprites are about 150 px). A full rig would need layered high-res art.
+- 3D test 01: 1.07 s/frame on the owner's RTX 4060; needs the PC + a paste per batch; full models not built.
+- Owner to choose the direction. The 3D work is kept (studio/pipeline, lib/textures).
