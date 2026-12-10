@@ -73,3 +73,12 @@ Read this first in every studio session. Update it after every milestone.
 - `studio/2d/bibo_v2.py`: Bibo cut-out rig traced from the sheet's front view (awaiting approval). Parts: body, belly (follows the mood colour), horns, tuft, arms (in front when raised), feet, eyes with blink and look, brows, 8 faces, 4 talk visemes. Same control dict and animation clips as the old rig.
 - `studio/2d/proto_v2.py`: the 12 s motion test, **0.087 s/frame on the cloud**. Comparison video: compare_old_vs_new.mp4.
 - Old-design work and the 3D work are kept as a fallback.
+
+## Dec 10, 2026: owner rule, "use the character sheet as is, change nothing"
+- Source of truth: `characters/bibo_mimi_official_sheet_2026-12-10.png`. NO tracing or redrawing. `bibo_v2.py` (the traced rig) is retired and kept only for reference.
+- `studio/2d/sheet_asis/lib/`: the 21 sheet drawings cut out unchanged (transparent background, neighbour fragments removed), listed in `catalog.json`:
+  - Bibo: front, side, back, laughing, excited, surprised, wink, angry, wave, reading
+  - Mimi: front, side, back, laughing, excited, surprised, content, upset, dance
+  - Pairs: hug, sleep
+- Allowed operations: move, scale, squash/stretch, tilt, mirror, swap between drawings, mood recolour (body and pale belly only; horns, eyes, cheeks and outline untouched).
+- `proto_v3.py` Bibo test: 0.04 s/frame. The limits come from the drawings available: no blink, no lip-sync, no independent arm motion, no sad Bibo drawing. The sheet sprites are only ~150 px, so they look soft when enlarged.
