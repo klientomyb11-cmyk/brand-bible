@@ -51,3 +51,13 @@ Read this first in every studio session. Update it after every milestone.
 - In Blender 4.x the Mix node has same-named float, vector and color sockets. Select them by `type == 'RGBA'`.
 - Test 01 findings to fix in Phase 2: (1) colours render too pale/washed (AgX + exposure 0.3 + white sheen): use Standard view transform or lower exposure, tint sheen with body colour; (2) a straight RGB blend teal→orange passes through muddy grey mid-transition: blend in HSV (animate hue/sat/value) or keep transitions short; (3) real scenes will render slower than the 1.07 s/frame test scene: re-benchmark on the first real shot.
 - Computer-use clicks can land in the wrong place if the owner is moving the mouse: ask them to keep hands off during runs.
+
+## Pipeline design (proposed Dec 10, 2026, awaiting owner OK)
+1. Script-built characters: simple shapes like the 2D design, rebuilt the same way every time. Faces: glossy 3D eyes plus swappable mouth and brow decals drawn from the existing 2D face set, so the faces match the books exactly.
+2. Small rig per character: root, body squash/stretch, fins, feet, eye target, jiggle on horns/tuft/crown. No full humanoid skeleton.
+3. Animation library of about 20 scripted clips (parameterised, e.g. walk speed and mood) stored as Actions in `lib/anim.blend`, placed via NLA.
+4. Sets: 4 to start (home, bedroom, garden, playroom), each with day/evening/night lights and 5 named cameras (wide, medium, closeA, closeB, OTS).
+5. Episodes are built from `shots.json`: one script builds every shot file (linked assets, marks, clips, mood/face keys, amplitude lip-sync, camera preset).
+6. Render cache: each shot is hashed (shot JSON + asset versions). An unchanged shot is never re-rendered. Intro, outro and title cards are rendered once and reused.
+7. Preview: 50% size, 12 fps, low samples. Final: full HD, 24 fps.
+8. One pasted command starts the whole overnight render queue. Claude checks contact sheets; the owner reviews the cut.
