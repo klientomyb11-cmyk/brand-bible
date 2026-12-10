@@ -67,3 +67,9 @@ Read this first in every studio session. Update it after every milestone.
 - Cut-out sprites from the Dec 8 sheet (`proto_sheet.py`): 0.035 s/frame, mood recolour works, but only 7 drawings, so no wave, no blink, no lip-sync, no sad face, and soft upscaled pixels (the sheet sprites are about 150 px). A full rig would need layered high-res art.
 - 3D test 01: 1.07 s/frame on the owner's RTX 4060; needs the PC + a paste per batch; full models not built.
 - Owner to choose the direction. The 3D work is kept (studio/pipeline, lib/textures).
+
+## NEW official design (Dec 10, 2026): owner's new character sheet replaces the gumdrop design
+- Reference sheet: Bibo teal, cream horns, curly teal tuft, round plush body, light belly; Mimi pink, flower crown, lashes, light belly. Sampled colours: Bibo body #97D9CE, belly #DEEEDF, horns #F6EBD6 (sheet palette #62B6B2 / #B6E4D9 / #F4EDD7 / #9FD1C7); Mimi #FE9BC9 / #FEDBDB / #FAEEDD / #D0AEE3.
+- `studio/2d/bibo_v2.py`: Bibo cut-out rig traced from the sheet's front view (awaiting approval). Parts: body, belly (follows the mood colour), horns, tuft, arms (in front when raised), feet, eyes with blink and look, brows, 8 faces, 4 talk visemes. Same control dict and animation clips as the old rig.
+- `studio/2d/proto_v2.py`: the 12 s motion test, **0.087 s/frame on the cloud**. Comparison video: compare_old_vs_new.mp4.
+- Old-design work and the 3D work are kept as a fallback.
