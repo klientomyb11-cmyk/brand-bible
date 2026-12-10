@@ -82,3 +82,5 @@ Read this first in every studio session. Update it after every milestone.
   - Pairs: hug, sleep
 - Allowed operations: move, scale, squash/stretch, tilt, mirror, swap between drawings, mood recolour (body and pale belly only; horns, eyes, cheeks and outline untouched).
 - `proto_v3.py` Bibo test: 0.04 s/frame. The limits come from the drawings available: no blink, no lip-sync, no independent arm motion, no sad Bibo drawing. The sheet sprites are only ~150 px, so they look soft when enlarged.
+- Mimi as-is mood recolour works (`sheet_asis/mimi_mood_test.png`). Body, ears and fins change colour; cheeks, crown, eyes and outline are protected. Mimi base measured #FDC1C9.
+- Higgsfield has 0 credits (free plan), so extra drawings must come from the owner's own image tool (prompt pack sent Dec 10).
