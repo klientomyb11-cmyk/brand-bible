@@ -18,6 +18,7 @@ Long-term goal: a brand big enough for its own merch.
 - Author name and every title start with **"Bibo and Mimi:"**
 - Live: Tracing Time, How Do You Feel?, Color Mix-Up
 - Ready to upload: Cute Cutting, My Body My Rules, Hide and Seek
+- Built Dec 15, 2026 (print-ready, not yet on KDP): Before, Now and Next!; Cut and Build!; My Body Belongs to Me! (code in books/2026-12/)
 - Max 3 books a week (one KDP account). Each book made like a pro KDP seller would, better every time.
 
 ## Social rules
