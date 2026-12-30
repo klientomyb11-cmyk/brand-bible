@@ -57,3 +57,14 @@ Read this before every 2D episode, and update it after every episode. Every rule
 3. **Lip-sync is amplitude-only** (4 mouth shapes). Next: Speko transcribe timestamps → vowel shapes (o / open / mid).
 4. **One set:** build the playroom, kitchen and bedroom sets with the same rules (Q3). Add a mid-ground parallax layer.
 5. **Graphic segments are flat:** add subtle paper texture / shadows to cards.
+
+## Dec 30: Jan batch EP002-EP007 (episodes/jan_batch/eps.py)
+- One engine (`Ep` class) now builds a whole episode from a short spec: stage(), intro(), hook_title(), showcase(), chal_dlg/chal_cfg/chal_sfx. The room set was added for indoor stories.
+- Lessons and fixes:
+  - **Q11 staging:** SC 1.6 for two-character scenes, with characters at least 420 px apart. SC 2.0 made them overlap. Use screen_feet=1420.
+  - **Q12 hook:** the title must be fully visible at frame 0 (pop_words t0=-.4). The hook banner shows from frame 0 and auto-fits to 900 px.
+  - **Q13 audio:** "Point to it!" waits for the challenge question to finish (no voice overlap).
+  - **Bug: Pool pickling of local functions.** Fixed with a module-level _job_fn plus a global episode, relying on fork.
+  - **Bug: cover_href.** Pool workers wrote one tmp file at the same time and grey covers appeared. Each process now uses its own tmp file.
+  - **Bug: afade 'd=.4'.** ffmpeg rejects it; it must be 'd=0.4'.
+- Each episode takes about 4 min to render on 2 CPUs. Loudness lands between -14.4 and -14.8 LUFS.
