@@ -37,23 +37,23 @@ def envelope(x, y, w=60, r=0, col='#FFF4E6', seal='#E8394F', s=1):
          + G(0, h * .08, w / 160, 0, f'<path d="{HEART}" fill="{seal}" {L(5)}/>'))
     return G(x, y, s, r, b)
 
-def lovebug(x, y, s=1, r=0, flip=False, wings=False):
+def lovebug(x, y, s=1, r=0, flip=False, wings=False, body='#E8394F', head='#3B2430', spot='#3B2430', tip='#FF7A9A'):
     """an original friendly ladybug with heart spots"""
     fx = -1 if flip else 1
     b = (f'<g transform="scale({fx},1)">'
          + (f'<ellipse cx="-30" cy="-46" rx="34" ry="20" fill="#E9F6FF" opacity=".85" {L(3)} transform="rotate(-30 -30 -46)"/><ellipse cx="6" cy="-52" rx="30" ry="18" fill="#E9F6FF" opacity=".85" {L(3)} transform="rotate(20 6 -52)"/>' if wings else '')
          + ''.join(f'<path d="M{dx},{14} q{dx * .5},16 {dx * .9},20" fill="none" {L(4)}/>' for dx in (-30, -8, 16))
-         + f'<ellipse cx="0" cy="0" rx="56" ry="40" fill="#E8394F" {L(4)}/>'
+         + f'<ellipse cx="0" cy="0" rx="56" ry="40" fill="{body}" {L(4)}/>'
          f'<path d="M0,-40 L0,40" {L(3.5)}/>'
-         + ''.join(f'<path d="{HEART}" transform="translate({px},{py}) scale(.33)" fill="#3B2430"/>' for px, py in ((-28, -14), (-22, 12), (22, -16), (30, 8), (6, 22)))
+         + ''.join(f'<path d="{HEART}" transform="translate({px},{py}) scale(.33)" fill="{spot}" {L(6)}/>' for px, py in ((-28, -14), (-22, 12), (22, -16), (30, 8), (6, 22)))
          + f'<ellipse cx="-14" cy="-24" rx="14" ry="6" fill="#FFFFFF" opacity=".45" transform="rotate(-18 -14 -24)"/>'
-         f'<circle cx="62" cy="-8" r="24" fill="#3B2430" {L(4)}/>'
+         f'<circle cx="62" cy="-8" r="24" fill="{head}" {L(4)}/>'
          f'<circle cx="68" cy="-14" r="7.5" fill="#FFFFFF"/><circle cx="70" cy="-14" r="4" fill="#1B1015"/><circle cx="71.5" cy="-16" r="1.5" fill="#FFFFFF"/>'
          f'<circle cx="52" cy="-15" r="6.5" fill="#FFFFFF"/><circle cx="53.5" cy="-15" r="3.5" fill="#1B1015"/>'
-         f'<path d="M58,2 Q66,9 74,0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>'
+         f'<path d="M58,2 Q66,9 74,0" fill="none" stroke="{"#FFFFFF" if head != "#FFFFFF" else INK}" stroke-width="3" stroke-linecap="round"/>'
          f'<circle cx="76" cy="-2" r="4" fill="#F7A0B5" opacity=".8"/>'
          f'<path d="M56,-30 Q50,-52 40,-60 M70,-30 Q78,-52 90,-58" fill="none" {L(3.5)}/>'
-         + G(40, -62, .32, -10, f'<path d="{HEART}" fill="#FF7A9A" {L(9)}/>') + G(91, -60, .32, 10, f'<path d="{HEART}" fill="#FF7A9A" {L(9)}/>')
+         + G(40, -62, .32, -10, f'<path d="{HEART}" fill="{tip}" {L(9)}/>') + G(91, -60, .32, 10, f'<path d="{HEART}" fill="{tip}" {L(9)}/>')
          + '</g>')
     return G(x, y, s, r, b)
 

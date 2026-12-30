@@ -196,7 +196,7 @@ def back(rnd_seed=8):
     b += label('Spread the love,', 306, 316, 27, RED, 'Archivo Black', extra=f'stroke="{INK}" stroke-width="4" paint-order="stroke"')
     b += label('one little page at a time!', 306, 345, 21, PLUM, 'Archivo Black')
     pts = [('Trace hearts, lines and letters', 'for steady little hands'),
-           ('Count candy hearts 1 to 10', 'and solve sweet mazes'),
+           ('Count candy hearts 1 to 10', 'and match the pairs'),
            ('Play I Spy and spot the difference', 'in cozy Valentine scenes'),
            ('Color and cut out cards to give', 'to friends, family and teachers'),
            ('72 pages for ages 3 to 5', 'with no reading needed')]
