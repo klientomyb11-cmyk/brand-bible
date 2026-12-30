@@ -90,3 +90,9 @@ Read this first in every studio session. Update it after every milestone.
 - The new character sheet (Dec 8 and Dec 10 versions), the traced rig `bibo_v2` and the as-is sprite work (`2d/sheet_asis/`) are paused and kept for reference only. Nothing was deleted.
 - The extra-drawings / Higgsfield / Canva plan is dropped.
 - Mood colours: approved palette on the original base (bibo #4FB39A, mimi #FF9CC8); curious and nervous still not approved.
+
+## Dec 30, 2026: EP001 produced (2D, cloud, free tools)
+- First full 2D episode: "The Egg That Wouldn't Wait" (62 s vertical, promo for Before, Now and Next!). Video: `media/ep001/` (v1 cut kept for history). Report: `studio/2d/episodes/ep001_egg/REPORT.md`.
+- New: rig v2 `studio/2d/puppet2.py`, library `studio/2d/lib/` (ep_lib, voice_tools, sfx2), and **`studio/2d/PRODUCTION_BRAIN.md`** (QC standards Q1-Q10, saved techniques, episode log, open problems). Read it before EP002.
+- Speed: 0.28 s/frame wall on the 2-CPU cloud box, so a 60 s episode renders in about 5 min, no PC needed.
+- The owner's PC pipeline (`C:\Users\klien\2D_CARTOON_PIPELINE`) was not reachable this session. Merge its lessons with PRODUCTION_BRAIN.md when it's connected.
